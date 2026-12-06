@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.0
+First scoped stable Node.js API release. No functional changes from qualified alpha.3. Opaque sRGB hex parsing, luminance and contrast arithmetic using WCAG 2.2 definitions. Does not assess rendered text size, transparency, gradients or full accessibility conformance. Reference: https://www.w3.org/TR/WCAG22/ and https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
+
 ## 0.1.0-alpha.3
 Enforces explicit boolean text-size classification; extends contrast reference and threshold checks.
 
