@@ -1,0 +1,14 @@
+{
+  "name": "abuzaid-chromatic-engine",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic sRGB color parsing and WCAG contrast helpers",
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
