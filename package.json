@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-chromatic-engine",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": true,
   "type": "module",
   "description": "Deterministic sRGB color parsing and WCAG contrast helpers",
@@ -19,5 +19,9 @@
   "homepage": "https://github.com/coachabuzaid-spec/abuzaid-chromatic-engine#readme",
   "bugs": {
     "url": "https://github.com/coachabuzaid-spec/abuzaid-chromatic-engine/issues"
-  }
+  },
+  "files": [
+    "src",
+    "NOTICE"
+  ]
 }
