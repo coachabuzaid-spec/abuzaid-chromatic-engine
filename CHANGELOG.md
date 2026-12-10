@@ -1,3 +1,7 @@
+## 1.1.0-rc.1
+
+- Add seeded property coverage and practical usage example. No runtime API change.
+
 # Changelog
 
 ## 1.0.0

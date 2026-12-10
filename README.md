@@ -28,3 +28,9 @@ Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuz
 Enforces explicit boolean text-size classification; extends contrast reference and threshold checks.
 
 ## 1.1.0-beta.1: auditPalette. Batch audit of explicit opaque foreground/background pairs, WCAG text thresholds and monochrome suggestions for failing pairs. Not a site-wide accessibility certification; font size, compositing and interaction need independent review.
+
+## Practical example: readable design tokens
+
+Import auditPalette from the released package. Submit a text/background pair with foreground #888888 and background #888888: the ratio is 1:1 and fails AA. The result suggests an opaque black or white foreground with a qualifying ratio. This checks explicit opaque pairs only, not an entire website or composited imagery.
+## Release candidate 1.1.0-rc.1
+Adds reproducible seeded property tests. Runtime implementation unchanged from beta. Prior stable release remains available. No production or clinical certification.
