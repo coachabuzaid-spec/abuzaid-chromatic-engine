@@ -26,3 +26,5 @@ Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuz
 
 ## Alpha.3 changes
 Enforces explicit boolean text-size classification; extends contrast reference and threshold checks.
+
+## 1.1.0-beta.1: auditPalette. Batch audit of explicit opaque foreground/background pairs, WCAG text thresholds and monochrome suggestions for failing pairs. Not a site-wide accessibility certification; font size, compositing and interaction need independent review.

@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {auditPalette} from '../src/index.mjs';
+test('contrast audit distinguishes pass fail',()=>{const r=auditPalette([{id:'a',foreground:'#fff',background:'#000'},{id:'b',foreground:'#888',background:'#888'}]);assert.equal(r.failed,1);assert.equal(r.results[0].suggestedForeground,null);assert.ok(r.results[1].suggestedRatio>=4.5);});
+test('large threshold explicit',()=>{const p={id:'a',foreground:'#777',background:'#fff'};assert.equal(auditPalette([p]).failed,1);assert.equal(auditPalette([{...p,large:true}]).failed,0);});
+test('invalid and duplicate pairs rejected',()=>{const p={id:'a',foreground:'#fff',background:'#000'};for(const x of [Array(1),[p,p],[{...p,large:'yes'}]])assert.throws(()=>auditPalette(x),TypeError);});
+test('empty audit not evidence of compliance',()=>assert.equal(auditPalette([]).checked,0));

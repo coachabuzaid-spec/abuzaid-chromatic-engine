@@ -8,3 +8,5 @@ Enforces explicit boolean text-size classification; extends contrast reference a
 
 ## 0.1.0-alpha.2
 Initial public preview.
+
+## 1.1.0-beta.1 - Additive API and regression tests; stable release preserved.
