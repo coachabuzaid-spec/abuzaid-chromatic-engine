@@ -1,3 +1,7 @@
+## 1.1.0
+
+- Scoped release preparation for the additive beta API and seeded qualification tests. Node engine declaration unchanged; matrix qualification covers Node 22 and 24.
+
 ## 1.1.0-rc.1
 
 - Add seeded property coverage and practical usage example. No runtime API change.

@@ -34,3 +34,6 @@ Enforces explicit boolean text-size classification; extends contrast reference a
 Import auditPalette from the released package. Submit a text/background pair with foreground #888888 and background #888888: the ratio is 1:1 and fails AA. The result suggests an opaque black or white foreground with a qualifying ratio. This checks explicit opaque pairs only, not an entire website or composited imagery.
 ## Release candidate 1.1.0-rc.1
 Adds reproducible seeded property tests. Runtime implementation unchanged from beta. Prior stable release remains available. No production or clinical certification.
+
+## Scoped 1.1.0 release preparation
+Tested on Node 22 and 24. Stable means the documented API scope only; not clinical, accessibility or production-site certification. Release is distributed as a GitHub archive, not an npm registry publication. Existing v1.0.0 remains available for rollback.
